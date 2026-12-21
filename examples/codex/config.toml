@@ -1,0 +1,3 @@
+[mcp_servers.renderbus]
+command = "/absolute/path/renderbus-mcp"
+args = ["--rft", "/absolute/path/rft"]

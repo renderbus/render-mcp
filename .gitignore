@@ -1,0 +1,10 @@
+/bin/
+/dist/
+/coverage.out
+*.exe
+*.log
+.env
+*.local.json
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,4 @@
+Renderbus MCP
+Independent adapter for read-only queries through a separately installed CLI.
+No external CLI, proprietary SDK or service entitlement is included.
+Go runtime notices accompany the binaries in licenses/go/LICENSE.
